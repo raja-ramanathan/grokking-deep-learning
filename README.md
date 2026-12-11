@@ -1,5 +1,7 @@
 # Grokking Deep Learning
 
+Study notes on the foundations of deep learning, from forward propagation and gradient descent to CNNs, language models, and recurrent neural networks.
+
 ## C1: Why learn deep learning?
 
 - notes
